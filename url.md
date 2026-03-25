@@ -1,0 +1,1 @@
+[Презентация](https://docs.google.com/presentation/d/1NSvtIyjLPSmeideICsd2VCR5237iAhR-/edit?usp=sharing&ouid=110949666188934896157&rtpof=true&sd=true)
