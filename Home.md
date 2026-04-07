@@ -25,4 +25,5 @@ _Задача: В ходе выполнения командного проек�
 
 [Репозиторий проекта](https://github.com/Alina-zh-123/tpmp-gr13a-lab4-code)
 
+[Описание проекта команды в Github Pages](https://alina-zh-123.github.io/tpmp-gr13a-lab4-code/)
 
