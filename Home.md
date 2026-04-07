@@ -23,6 +23,6 @@ _Задача: В ходе выполнения командного проек�
 
 [Презентация проекта](url)
 
-[Репозиторий проекта](https://github.com/Liza5432/tpmp-gr13a-lab4-code)
+[Репозиторий проекта](https://github.com/Alina-zh-123/tpmp-gr13a-lab4-code)
 
 
